@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30",
- "lastAdded": "2026-11-24",
+ "updated": "2026-12-01",
+ "lastAdded": "2026-12-01",
  "lessons": [
   {
    "id": "nce-001",
@@ -1009,6 +1009,56 @@
     }
    ],
    "id": "nce-20261124"
+  },
+  {
+   "title": "Lesson: Write Day by Day",
+   "en": [
+    "Every day, Tom follows the same simple rule: write down three things to be thankful for.",
+    "They talked about the future dreams, and the friend shared a valuable piece of advice.",
+    "From that day on, Tom started to take a ten-minute walk every morning.",
+    "At the end of the month, Tom looked back with a quiet sense of pride.",
+    "This is the power of small steps. Day by day, we become better versions of ourselves."
+   ],
+   "cn": [
+    "每天，Tom都遵循同一条简单的准则：每天运动一小时。",
+    "他们聊起了学习计划，朋友分享了一条宝贵的建议。",
+    "从那天起，Tom每天早上开始散步十分钟。",
+    "月末，Tom带着一份平静的自豪回顾这个月。",
+    "这就是小步前进的力量。日复一日，我们成为更好的自己。"
+   ],
+   "words": [
+    {
+     "w": "improve",
+     "p": "/ɪmˈpruːv/",
+     "m": "v. 改善"
+    },
+    {
+     "w": "mind",
+     "p": "/maɪnd/",
+     "m": "n. 头脑；心灵"
+    },
+    {
+     "w": "habit",
+     "p": "/ˈhæbɪt/",
+     "m": "n. 习惯"
+    },
+    {
+     "w": "achieve",
+     "p": "/əˈtʃiːv/",
+     "m": "v. 达成"
+    },
+    {
+     "w": "balance",
+     "p": "/ˈbæləns/",
+     "m": "n. 平衡"
+    },
+    {
+     "w": "valuable",
+     "p": "/ˈvæljuəbl/",
+     "m": "adj. 宝贵的"
+    }
+   ],
+   "id": "nce-20261201"
   }
  ]
 }
