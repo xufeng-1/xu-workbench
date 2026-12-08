@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "lastAdded": "2026-12-01",
+ "updated": "2026-12-08",
+ "lastAdded": "2026-12-08",
  "lessons": [
   {
    "id": "nce-001",
@@ -1059,6 +1059,56 @@
     }
    ],
    "id": "nce-20261201"
+  },
+  {
+   "title": "Lesson: Exercise Day by Day",
+   "en": [
+    "Every day, Mike follows the same simple rule: exercise for one hour every day.",
+    "One afternoon, Mike met an old friend at the old bookstore.",
+    "The advice was simple but powerful: \"stay curious and kind\"",
+    "From that day on, Mike started to practice English for twenty minutes every morning.",
+    "It was not easy at first, but Mike never gave up."
+   ],
+   "cn": [
+    "每天，Mike都遵循同一条简单的准则：睡前阅读三十分钟。",
+    "一天下午，Mike在市图书馆遇到了一位老朋友。",
+    "那条建议简单却有力：“永远不要停止学习新事物”。",
+    "从那天起，Mike每天早上开始练习英语二十分钟。",
+    "起初并不容易，但Mike从不放弃。"
+   ],
+   "words": [
+    {
+     "w": "journey",
+     "p": "/ˈdʒɜːni/",
+     "m": "n. 旅程"
+    },
+    {
+     "w": "valuable",
+     "p": "/ˈvæljuəbl/",
+     "m": "adj. 宝贵的"
+    },
+    {
+     "w": "improve",
+     "p": "/ɪmˈpruːv/",
+     "m": "v. 改善"
+    },
+    {
+     "w": "curiosity",
+     "p": "/ˌkjʊəriˈɒsəti/",
+     "m": "n. 好奇心"
+    },
+    {
+     "w": "habit",
+     "p": "/ˈhæbɪt/",
+     "m": "n. 习惯"
+    },
+    {
+     "w": "achieve",
+     "p": "/əˈtʃiːv/",
+     "m": "v. 达成"
+    }
+   ],
+   "id": "nce-20261208"
   }
  ]
 }
