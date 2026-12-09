@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "parts": {
   "fatburn": [
+   {
+    "title": "晨间燃脂",
+    "author": "抖音热门",
+    "duration": "",
+    "url": "https://www.douyin.com/search/%E6%99%A8%E9%97%B4%E7%87%83%E8%84%82?type=video",
+    "cover": ""
+   },
+   {
+    "title": "有氧操",
+    "author": "抖音热门",
+    "duration": "",
+    "url": "https://www.douyin.com/search/%E6%9C%89%E6%B0%A7%E6%93%8D?type=video",
+    "cover": ""
+   },
    {
     "title": "全身燃脂",
     "author": "抖音热门",
     "duration": "",
     "url": "https://www.douyin.com/search/%E5%85%A8%E8%BA%AB%E7%87%83%E8%84%82?type=video",
-    "cover": ""
-   },
-   {
-    "title": "跳绳燃脂",
-    "author": "抖音热门",
-    "duration": "",
-    "url": "https://www.douyin.com/search/%E8%B7%B3%E7%BB%B3%E7%87%83%E8%84%82?type=video",
-    "cover": ""
-   },
-   {
-    "title": "HIIT燃脂",
-    "author": "抖音热门",
-    "duration": "",
-    "url": "https://www.douyin.com/search/HIIT%E7%87%83%E8%84%82?type=video",
     "cover": ""
    }
   ],
@@ -72,6 +72,13 @@
   ],
   "core": [
    {
+    "title": "腹肌训练",
+    "author": "抖音热门",
+    "duration": "",
+    "url": "https://www.douyin.com/search/%E8%85%B9%E8%82%8C%E8%AE%AD%E7%BB%83?type=video",
+    "cover": ""
+   },
+   {
     "title": "核心力量",
     "author": "抖音热门",
     "duration": "",
@@ -83,13 +90,6 @@
     "author": "抖音热门",
     "duration": "",
     "url": "https://www.douyin.com/search/%E4%BD%93%E8%83%BD%E8%AE%AD%E7%BB%83?type=video",
-    "cover": ""
-   },
-   {
-    "title": "平板支撑",
-    "author": "抖音热门",
-    "duration": "",
-    "url": "https://www.douyin.com/search/%E5%B9%B3%E6%9D%BF%E6%94%AF%E6%92%91?type=video",
     "cover": ""
    }
   ],
