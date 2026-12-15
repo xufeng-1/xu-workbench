@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "lastAdded": "2026-12-08",
+ "updated": "2026-12-16",
+ "lastAdded": "2026-12-16",
  "lessons": [
   {
    "id": "nce-001",
@@ -1109,6 +1109,56 @@
     }
    ],
    "id": "nce-20261208"
+  },
+  {
+   "title": "Lesson: Finish Day by Day",
+   "en": [
+    "One afternoon, Xu met an old friend at the little café.",
+    "They talked about the new hobbies, and the friend shared a valuable piece of advice.",
+    "The advice was simple but powerful: \"stay curious and kind\"",
+    "Slowly, small changes began to appear in Xu's life.",
+    "At the end of the month, Xu looked back with a quiet sense of pride."
+   ],
+   "cn": [
+    "一天下午，Xu在小咖啡馆遇到了一位老朋友。",
+    "他们聊起了工作与生活的平衡，朋友分享了一条宝贵的建议。",
+    "那条建议简单却有力：“慢下来，享受过程”。",
+    "慢慢地，小小的改变开始出现在Xu的生活里。",
+    "月末，Xu带着一份平静的自豪回顾这个月。"
+   ],
+   "words": [
+    {
+     "w": "habit",
+     "p": "/ˈhæbɪt/",
+     "m": "n. 习惯"
+    },
+    {
+     "w": "mind",
+     "p": "/maɪnd/",
+     "m": "n. 头脑；心灵"
+    },
+    {
+     "w": "curiosity",
+     "p": "/ˌkjʊəriˈɒsəti/",
+     "m": "n. 好奇心"
+    },
+    {
+     "w": "patience",
+     "p": "/ˈpeɪʃns/",
+     "m": "n. 耐心"
+    },
+    {
+     "w": "valuable",
+     "p": "/ˈvæljuəbl/",
+     "m": "adj. 宝贵的"
+    },
+    {
+     "w": "strength",
+     "p": "/streŋθ/",
+     "m": "n. 力量"
+    }
+   ],
+   "id": "nce-20261216"
   }
  ]
 }
