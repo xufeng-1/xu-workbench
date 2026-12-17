@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "parts": {
   "fatburn": [
+   {
+    "title": "有氧操",
+    "author": "抖音热门",
+    "duration": "",
+    "url": "https://www.douyin.com/search/%E6%9C%89%E6%B0%A7%E6%93%8D?type=video",
+    "cover": ""
+   },
+   {
+    "title": "全身燃脂",
+    "author": "抖音热门",
+    "duration": "",
+    "url": "https://www.douyin.com/search/%E5%85%A8%E8%BA%AB%E7%87%83%E8%84%82?type=video",
+    "cover": ""
+   },
    {
     "title": "跳绳燃脂",
     "author": "抖音热门",
     "duration": "",
     "url": "https://www.douyin.com/search/%E8%B7%B3%E7%BB%B3%E7%87%83%E8%84%82?type=video",
-    "cover": ""
-   },
-   {
-    "title": "HIIT燃脂",
-    "author": "抖音热门",
-    "duration": "",
-    "url": "https://www.douyin.com/search/HIIT%E7%87%83%E8%84%82?type=video",
-    "cover": ""
-   },
-   {
-    "title": "晨间燃脂",
-    "author": "抖音热门",
-    "duration": "",
-    "url": "https://www.douyin.com/search/%E6%99%A8%E9%97%B4%E7%87%83%E8%84%82?type=video",
     "cover": ""
    }
   ],
@@ -95,6 +95,13 @@
   ],
   "stretch": [
    {
+    "title": "睡前放松",
+    "author": "抖音热门",
+    "duration": "",
+    "url": "https://www.douyin.com/search/%E7%9D%A1%E5%89%8D%E6%94%BE%E6%9D%BE?type=video",
+    "cover": ""
+   },
+   {
     "title": "瑜伽",
     "author": "抖音热门",
     "duration": "",
@@ -107,16 +114,16 @@
     "duration": "",
     "url": "https://www.douyin.com/search/%E6%9F%94%E9%9F%A7%E6%80%A7%E8%AE%AD%E7%BB%83?type=video",
     "cover": ""
-   },
-   {
-    "title": "晨间拉伸",
-    "author": "抖音热门",
-    "duration": "",
-    "url": "https://www.douyin.com/search/%E6%99%A8%E9%97%B4%E6%8B%89%E4%BC%B8?type=video",
-    "cover": ""
    }
   ],
   "cardio": [
+   {
+    "title": "跑步",
+    "author": "抖音热门",
+    "duration": "",
+    "url": "https://www.douyin.com/search/%E8%B7%91%E6%AD%A5?type=video",
+    "cover": ""
+   },
    {
     "title": "室内有氧",
     "author": "抖音热门",
@@ -129,13 +136,6 @@
     "author": "抖音热门",
     "duration": "",
     "url": "https://www.douyin.com/search/%E8%B7%B3%E7%BB%B3?type=video",
-    "cover": ""
-   },
-   {
-    "title": "心肺训练",
-    "author": "抖音热门",
-    "duration": "",
-    "url": "https://www.douyin.com/search/%E5%BF%83%E8%82%BA%E8%AE%AD%E7%BB%83?type=video",
     "cover": ""
    }
   ]
