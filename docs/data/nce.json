@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22",
- "lastAdded": "2026-12-16",
+ "updated": "2026-12-23",
+ "lastAdded": "2026-12-23",
  "lessons": [
   {
    "id": "nce-001",
@@ -1159,6 +1159,56 @@
     }
    ],
    "id": "nce-20261216"
+  },
+  {
+   "title": "Lesson: Read Day by Day",
+   "en": [
+    "One afternoon, Anna met an old friend at the community park.",
+    "The advice was simple but powerful: \"slow down and enjoy the journey\"",
+    "It was not easy at first, but Anna never gave up.",
+    "Slowly, small changes began to appear in Anna's life.",
+    "At the end of the month, Anna looked back with a quiet sense of pride."
+   ],
+   "cn": [
+    "一天下午，Anna在小咖啡馆遇到了一位老朋友。",
+    "那条建议简单却有力：“永远不要停止学习新事物”。",
+    "起初并不容易，但Anna从不放弃。",
+    "慢慢地，小小的改变开始出现在Anna的生活里。",
+    "月末，Anna带着一份平静的自豪回顾这个月。"
+   ],
+   "words": [
+    {
+     "w": "advice",
+     "p": "/ədˈvaɪs/",
+     "m": "n. 建议"
+    },
+    {
+     "w": "decision",
+     "p": "/dɪˈsɪʒn/",
+     "m": "n. 决定"
+    },
+    {
+     "w": "habit",
+     "p": "/ˈhæbɪt/",
+     "m": "n. 习惯"
+    },
+    {
+     "w": "patience",
+     "p": "/ˈpeɪʃns/",
+     "m": "n. 耐心"
+    },
+    {
+     "w": "valuable",
+     "p": "/ˈvæljuəbl/",
+     "m": "adj. 宝贵的"
+    },
+    {
+     "w": "mind",
+     "p": "/maɪnd/",
+     "m": "n. 头脑；心灵"
+    }
+   ],
+   "id": "nce-20261223"
   }
  ]
 }
