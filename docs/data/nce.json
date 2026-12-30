@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29",
- "lastAdded": "2026-12-23",
+ "updated": "2026-12-30",
+ "lastAdded": "2026-12-30",
  "lessons": [
   {
    "id": "nce-001",
@@ -1209,6 +1209,56 @@
     }
    ],
    "id": "nce-20261223"
+  },
+  {
+   "title": "Lesson: Read Day by Day",
+   "en": [
+    "One afternoon, Lily met an old friend at the old bookstore.",
+    "From that day on, Lily started to write in a journal every morning.",
+    "It was not easy at first, but Lily never gave up.",
+    "Slowly, small changes began to appear in Lily's life.",
+    "This is the power of small steps. Day by day, we become better versions of ourselves."
+   ],
+   "cn": [
+    "一天下午，Lily在旧书店遇到了一位老朋友。",
+    "从那天起，Lily每天早上开始散步十分钟。",
+    "起初并不容易，但Lily从不放弃。",
+    "慢慢地，小小的改变开始出现在Lily的生活里。",
+    "这就是小步前进的力量。日复一日，我们成为更好的自己。"
+   ],
+   "words": [
+    {
+     "w": "habit",
+     "p": "/ˈhæbɪt/",
+     "m": "n. 习惯"
+    },
+    {
+     "w": "achieve",
+     "p": "/əˈtʃiːv/",
+     "m": "v. 达成"
+    },
+    {
+     "w": "balance",
+     "p": "/ˈbæləns/",
+     "m": "n. 平衡"
+    },
+    {
+     "w": "valuable",
+     "p": "/ˈvæljuəbl/",
+     "m": "adj. 宝贵的"
+    },
+    {
+     "w": "strength",
+     "p": "/streŋθ/",
+     "m": "n. 力量"
+    },
+    {
+     "w": "patience",
+     "p": "/ˈpeɪʃns/",
+     "m": "n. 耐心"
+    }
+   ],
+   "id": "nce-20261230"
   }
  ]
 }
